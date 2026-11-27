@@ -1,0 +1,87 @@
+{
+  "name": "fluxroute-vscode",
+  "displayName": "FluxRoute Smart Model Router",
+  "description": "Real-time intra-workflow LLM model router across Gemini, Claude, ChatGPT/OpenAI, OpenRouter, and Ollama with AES-256-GCM key vault, handcrafted relay console, and manual/auto switch gates.",
+  "version": "1.0.0",
+  "publisher": "fluxroute",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "homepage": "https://github.com/Sunil56224972/FluxRoute",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sunil56224972/FluxRoute.git"
+  },
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": [
+    "AI",
+    "Chat",
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "chatParticipants": [
+      {
+        "id": "fluxroute.router",
+        "name": "router",
+        "fullName": "FluxRoute Smart Model Router",
+        "description": "Automatically selects or asks permission to switch between Gemini, Claude, ChatGPT/OpenAI, and economy models per workflow phase.",
+        "isSticky": true
+      }
+    ],
+    "commands": [
+      {
+        "command": "fluxroute.openDashboard",
+        "title": "FluxRoute: Open Live Router Console"
+      },
+      {
+        "command": "fluxroute.analyzeActiveTask",
+        "title": "FluxRoute: Analyze Current File / Task & Recommend Model"
+      },
+      {
+        "command": "fluxroute.switchMode",
+        "title": "FluxRoute: Change Routing Mode (Manual Gate / Auto Relay / Signal / Off)"
+      },
+      {
+        "command": "fluxroute.manageVaultKey",
+        "title": "FluxRoute: Save Provider API Key in Encrypted Vault (AES-256-GCM)"
+      },
+      {
+        "command": "fluxroute.copyHandoffCapsule",
+        "title": "FluxRoute: Generate & Copy Mid-Workflow Context Handoff Capsule"
+      },
+      {
+        "command": "fluxroute.syncCatalog",
+        "title": "FluxRoute: Sync Live LLM Models & Token Pricing"
+      }
+    ],
+    "configuration": {
+      "title": "FluxRoute Smart Model Router",
+      "properties": {
+        "fluxroute.assumedActiveModel": {
+          "type": "string",
+          "default": "anthropic/claude-opus-4",
+          "description": "Default primary frontier model assumed when monitoring mid-workflow file and diagnostic transitions."
+        },
+        "fluxroute.realtimeWorkspaceMonitor": {
+          "type": "boolean",
+          "default": true,
+          "description": "Monitor real-time editor phase transitions (e.g. code -> docs/tests or error spikes) and prompt to switch models."
+        },
+        "fluxroute.nodeExecutable": {
+          "type": "string",
+          "default": "node",
+          "description": "Path to Node.js >=22.5 binary used to run the shared SQLite FluxRoute core."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build-vsix.mjs --compile-only",
+    "package": "node scripts/build-vsix.mjs --package"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "router": {
+      "command": "node",
+      "args": [
+        "--no-warnings",
+        "${PLUGIN_ROOT}/bin/fluxroute-cli.mjs"
+      ]
+    }
+  }
+}

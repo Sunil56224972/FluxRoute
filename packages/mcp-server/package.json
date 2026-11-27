@@ -1,0 +1,19 @@
+{
+  "name": "@fluxroute/mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/cli.js",
+  "bin": {
+    "fluxroute-mcp": "./dist/cli.js"
+  },
+  "scripts": {
+    "build:ui": "node scripts/build-ui.mjs",
+    "build": "npm run build:ui && tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@fluxroute/core": "*",
+    "@modelcontextprotocol/ext-apps": "^1.1.0",
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.24.2"
+  }
+}

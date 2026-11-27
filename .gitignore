@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Compiled intermediate outputs (rebuilt via npm run build)
+packages/core/dist/
+packages/mcp-server/dist/
+packages/mcp-server/src/generated/
+packages/mcp-server/ui-src/.bundle.tmp.js
+packages/vscode-extension/dist/
+packages/vscode-extension/bin/
+packages/vscode-extension/README.md
+*.tsbuildinfo
+
+# Local workspace agent mirror (populated by scripts/bundle-plugin.mjs)
+.agents/
+.agent/
+
+# Security: NEVER commit local databases, master keys, or environment secrets
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.vault.key
+.vault.key.*
+.env
+.env.*
+!.env.example
+
+# OS metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,43 @@
+{
+  "fluxroute-realtime-router": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node --no-warnings ./bin/fluxroute-cli.mjs --hook",
+        "timeout": 15
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node --no-warnings ./bin/fluxroute-cli.mjs --hook",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node --no-warnings ./bin/fluxroute-cli.mjs --hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node --no-warnings ./bin/fluxroute-cli.mjs --hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

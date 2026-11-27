@@ -1,0 +1,31 @@
+{
+  "name": "fluxroute",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time intra-workflow multi-LLM model router across Gemini, Claude, ChatGPT/OpenAI, OpenRouter, and Ollama with live credit-saving gates, MCP Server + UI, Antigravity Plugin, and VS Code Extension.",
+  "homepage": "https://github.com/Sunil56224972/FluxRoute",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sunil56224972/FluxRoute.git"
+  },
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present && node scripts/bundle-plugin.mjs",
+    "bundle:plugin": "node scripts/bundle-plugin.mjs",
+    "package:vscode": "npm --workspace fluxroute-vscode run package",
+    "test": "node --no-warnings --experimental-strip-types --test tests/e2e.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/vscode": "^1.96.0",
+    "@vscode/vsce": "^3.3.2",
+    "esbuild": "^0.25.1",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

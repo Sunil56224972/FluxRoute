@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- 10% empty outer margin (26px..230px): Hand-drafted Mechanical Relay Chassis -->
+  <rect x="26" y="26" width="204" height="204" rx="42" fill="#161513" stroke="#36342F" stroke-width="6"/>
+  <rect x="34" y="34" width="188" height="188" rx="35" stroke="#F2EFE9" stroke-opacity="0.08" stroke-width="2"/>
+
+  <!-- Etched Corner Instrument Screws -->
+  <circle cx="52" cy="52" r="4" fill="#2A2824" stroke="#57534A" stroke-width="1.5"/>
+  <circle cx="204" cy="52" r="4" fill="#2A2824" stroke="#57534A" stroke-width="1.5"/>
+  <circle cx="52" cy="204" r="4" fill="#2A2824" stroke="#57534A" stroke-width="1.5"/>
+  <circle cx="204" cy="204" r="4" fill="#2A2824" stroke="#57534A" stroke-width="1.5"/>
+
+  <!-- Input Bus -->
+  <line x1="58" y1="128" x2="108" y2="128" stroke="#F2EFE9" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Lower Economy Rail (Oxidised Sage) -->
+  <path d="M150 166 H196" stroke="#4E9F76" stroke-width="9" stroke-linecap="round"/>
+  <path d="M108 128 L150 166" stroke="#4E9F76" stroke-opacity="0.32" stroke-width="5" stroke-dasharray="6 8" stroke-linecap="round"/>
+
+  <!-- Upper Active Mechanical Relay Arm (Terracotta Copper) -->
+  <path d="M108 128 L152 88 H196" stroke="#D97757" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Precision Contact Terminals & Brass Pivot -->
+  <circle cx="62" cy="128" r="9" fill="#161513" stroke="#F2EFE9" stroke-width="5"/>
+  <circle cx="194" cy="88" r="9" fill="#161513" stroke="#D97757" stroke-width="5"/>
+  <circle cx="194" cy="166" r="9" fill="#161513" stroke="#4E9F76" stroke-width="5"/>
+
+  <circle cx="108" cy="128" r="13" fill="#161513" stroke="#D97757" stroke-width="5"/>
+  <circle cx="108" cy="128" r="4.5" fill="#F2EFE9"/>
+</svg>

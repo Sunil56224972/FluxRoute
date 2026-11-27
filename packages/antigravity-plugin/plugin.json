@@ -1,0 +1,18 @@
+{
+  "name": "fluxroute",
+  "displayName": "FluxRoute Smart Model Router",
+  "version": "1.0.0",
+  "description": "Real-time intra-workflow multi-LLM router across Gemini, Claude, ChatGPT/OpenAI, OpenRouter, and Ollama with live credit-saving notifications and manual/auto switch gates.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/Sunil56224972/FluxRoute",
+  "repository": "https://github.com/Sunil56224972/FluxRoute",
+  "author": {
+    "name": "Sunil56224972",
+    "url": "https://github.com/Sunil56224972"
+  },
+  "suggestedPrompts": [
+    "Open the FluxRoute live model router dashboard",
+    "Analyze my current workflow and configure real-time model switching",
+    "Sync live LLM models and show my token cost savings telemetry"
+  ]
+}
